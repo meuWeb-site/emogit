@@ -1,9 +1,6 @@
 <!-- 
 Git Commit
 
-:sparkles: Emogit 2.0
-CM: Ancora Lista-Completa
-
  -->
 
 
@@ -13,6 +10,14 @@ Você encontrou sua lista completa de emojis para usar nos seus commits. Por exe
 
     git commit -m "✨ :sparkles: Adiciona nova funcionalidade!"
 
+## Commit Message
+
+:sparkles: Emogit 2.0
+CM: Corrige lista completa local, exibe em primeiro lugar e ativa foco automático na pesquisa
+
+## Prompt
+
+Agy, atue como dev sênior nesta tarefa e ao final atualize README.md em ## Commit Message
 
 
 ### Lista Emojis para Commits

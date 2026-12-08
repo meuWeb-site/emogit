@@ -81,13 +81,13 @@ body {
 /* Hero Section */
 .hero {
     text-align: center;
-    padding: 3rem 0;
-    margin-bottom: 3rem;
+    padding: 1.75rem 0 1.25rem;
+    margin-bottom: 1.25rem;
 }
 
 .hero h1 {
     font-size: 2.5rem;
-    margin-bottom: 1rem;
+    margin-bottom: 0.75rem;
     background: linear-gradient(135deg, var(--accent) 0%, #7c3aed 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -101,9 +101,16 @@ body {
     margin: 0 auto;
 }
 
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
 .dê-uma-estrela {
     display: inline-block;
-    margin-top: 1rem;
     padding: 0.5rem 1rem;
     background: var(--accent);
     color: white;
@@ -126,8 +133,8 @@ body {
     background: var(--code-bg);
     border: 1px solid var(--border-color);
     border-radius: 12px;
-    padding: 1.5rem;
-    margin: 2rem 0;
+    padding: 1rem 1.25rem;
+    margin: 1rem 0 2rem;
     position: relative;
     overflow: hidden;
 }
@@ -161,9 +168,11 @@ body {
 .section-header {
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
     gap: 0.75rem;
-    margin-bottom: 1.5rem;
-    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
     border-bottom: 2px solid var(--border-color);
 }
 
@@ -183,7 +192,7 @@ body {
 
 /* Search Box */
 .search-box {
-    margin-bottom: 2rem;
+    margin-bottom: 1.25rem;
 }
 
 .search-input {
@@ -200,7 +209,7 @@ body {
 .search-input:focus {
     outline: none;
     border-color: var(--accent);
-    box-shadow: 0 0 0 3px rgba(3, 102, 214, 0.1);
+    box-shadow: 0 0 0 4px rgba(88, 166, 255, 0.2);
 }
 
 .search-input::placeholder {
@@ -263,10 +272,11 @@ body {
 }
 
 .emoji-card {
+    position: relative;
     background: var(--card-bg);
     border: 1px solid var(--border-color);
     border-radius: 12px;
-    padding: 1.5rem;
+    padding: 1.15rem 1.25rem;
     transition: var(--transition);
     cursor: pointer;
     display: flex;
@@ -274,26 +284,53 @@ body {
     gap: 1rem;
 }
 
-.emoji-card:hover {
+.emoji-card:hover,
+.emoji-card:focus-visible {
     transform: translateY(-4px);
     box-shadow: 0 8px 16px var(--shadow);
     border-color: var(--accent);
+    outline: none;
 }
 
 .emoji-icon {
     font-size: 2rem;
+    line-height: 1;
+    width: 2.25rem;
+    height: 2.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     flex-shrink: 0;
+}
+
+.emoji-icon img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
 }
 
 .emoji-info {
     flex: 1;
+    min-width: 0;
 }
 
 .emoji-code {
     font-family: 'Courier New', monospace;
-    font-size: 0.85rem;
+    font-size: 0.9rem;
+    font-weight: 600;
     color: var(--accent);
-    margin-top: 0.25rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.emoji-label {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    margin-top: 0.2rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 /* Copy Button */
@@ -543,14 +580,6 @@ body {
     .back-to-top {
         bottom: 1rem;
         right: 1rem;
-        width: 45px;
-        height: 45px;
-        font-size: 1.3rem;
-    }
-
-    .theme-toggle-btn {
-        bottom: 1rem;
-        left: 1rem;
         width: 45px;
         height: 45px;
         font-size: 1.3rem;
